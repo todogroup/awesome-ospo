@@ -48,6 +48,7 @@ Tools for tracking and visualizing GitHub activity.
 - [Issue/PR/Discussion Metrics](https://github.com/github/issue-metrics) - A GitHub Action that searches for pull requests/issues/discussions in a repository or organization and measures several available metrics like time to close and time to first response. It calculates the metrics and writes the metrics to a Markdown file. The issues/pull requests/discussions can be filtered by using a search query.
 - [Augur](https://github.com/chaoss/augur) - A software suite for collecting and measuring structured data about OSS communities.
 - [GitHub Repo Analytics](https://github.com/exmergo/github-repo-analytics) - A free, self-hosted template that preserves GitHub repository traffic history beyond 14 days and reports downloads, issues, and pull requests in a repository you own.
+- [PickOpenSource Repo Health Check](https://pickopensource.com/repo-health) - A free web tool that reports whether a public GitHub repository is maintained: last commit, commits and authors in the past 90 days, release cadence, issues opened versus closed, and OSI license match, with a badge maintainers can embed in their README.
 
 ## GitHub Management
 
