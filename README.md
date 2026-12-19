@@ -92,6 +92,7 @@ Tools for assessing and improving project quality.
 Tools/frameworks for managing software supply chain security.
 
 - [OpenChain Conformance](https://openchainproject.org) - The OpenChain Specification is a way for companies using Free/Libre and Open Source Software (FLOSS) to show that they meet the key requirements for quality compliance programs. Companies can voluntarily self-certify, at no cost, by using this web application.
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed offline Python 3.10+ CLI and local stdio MCP server for symlink-safe SHA-256 and Ed25519 release artifact manifest verification and deterministic evidence bundle checks.
 
 ## Licensing
 
