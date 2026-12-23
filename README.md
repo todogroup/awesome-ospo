@@ -150,6 +150,12 @@ The following organizations have formal or informal programs for offering in-kin
 - [AWS](https://aws.amazon.com/opensource/) - A program started in 2019 to provide promotional credits to open source projects. Details are in [this blog post](https://aws.amazon.com/blogs/opensource/aws-promotional-credits-open-source-projects/) (Last Updated: April 14, 2021)
 - [Azure Credits](https://opensource.microsoft.com/azure-credits/) - This program grants Azure credits to open source projects, which developers can use for testing, storage, or other development.
 
+## Related Lists
+
+Curated lists that complement the tools collected here.
+
+- [Awesome Open Source Ecosystem](https://github.com/open-source-welt/awesome-open-source-ecosystem#readme) - Organizations, guides, licensing resources, policies, platforms and events around open source.
+
 ## Content License
 
 [![License: CC BY-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/80x15/svg/by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/) © Contributors 2016-2021
