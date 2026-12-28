@@ -25,6 +25,7 @@ CI/CD platforms and tools.
 - [Spinnaker](https://spinnaker.io/) - Multi-cloud continuous delivery platform for releasing software changes with high velocity and confidence.
 - [Tekton](https://tekton.dev/) - Powerful and flexible open source framework for creating CI/CD systems, allowing developers to build, test, and deploy across cloud providers and on-premise systems.
 - [Travis CI](https://www.travis-ci.com/) - A hosted continuous integration service used to build and test software projects hosted at GitHub and Bitbucket.
+- [Zipline](https://zipline.fast/) - Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU, with the cost of each run, job, repository and workflow.
 
 ## Contributor License Agreements / Developer Certificate of Origins
 
