@@ -12,6 +12,7 @@ Tools for managing and automating code review processes.
 - [pull-review](https://github.com/imsky/pull-review) - Assign pull request reviewers intelligently, inspired by mention-bot.
 - [pull-request-size](https://github.com/noqcks/pull-request-size) - Automatically adds GitHub labels based on the size of a pull request.
 - [Pullie](https://github.com/godaddy/pullie) - GitHub App that helps with pull requests (requests reviews, links Jira tickets, reminds users about missing required file changes e.g., changelog entries).
+- [contrib-gate](https://github.com/Havertz2/contrib-gate) - GitHub Action and CLI that checks a pull request against your contribution rules (linked issue, tests, AI-use disclosure, scope) and keeps one polite checklist comment up to date.
 
 ## Continuous Integration / Continuous Delivery
 
